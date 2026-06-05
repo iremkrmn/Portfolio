@@ -1,12 +1,17 @@
 # Portfolio
-My Portfolio Website
-Projects completed:
+Irem Yalcin Portfolio
 
-- HTML Portfolio Website
-- CSS Styling Project
-- JavaScript Portfolio Upgrade
+This portfolio website was created using:
 
-Technologies:
 - HTML
 - CSS
 - JavaScript
+
+Projects Included:
+
+1. HTML Portfolio Website
+2. CSS Styling Project
+3. JavaScript Portfolio Upgrade
+
+Author:
+Irem Yalcin
